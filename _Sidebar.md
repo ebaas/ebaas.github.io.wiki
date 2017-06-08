@@ -6,11 +6,7 @@
 * [[Getting started|Getting started]]
 * [[Redis URI and connection details]]
 * [[Basic usage]]
-* [[Asynchronous API|Asynchronous-API]]
-* [[Reactive API (4.x)|Reactive API (4.0)]]
-* [[Reactive API (5.x)|Reactive API (5.0)]]
 
 **Advanced usage**
 * [[Configuring Client resources]]
-* [[Client options]]
 
