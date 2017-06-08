@@ -19,28 +19,4 @@
 **Advanced usage**
 * [[Configuring Client resources]]
 * [[Client options]]
-* [[Dynamic Command Interfaces|Redis-Command-Interfaces]]
-* [[SSL Connections|SSL-Connections]]
-* [[Unix Domain Sockets|Unix-Domain-Sockets]]
-* [[Streaming API|Streaming-API]]
-* [[Events|Connection-Events]]
-* [[Stateful Connections|Stateful-Connections]]
-* [[Pipelining/Flushing|Pipelining-and-command-flushing]]
-* [[Connection Pooling]]
-* [[Custom commands|Custom-commands,-outputs-and-command-mechanics]]
 
-**Integration and Extension**
-* [[Codecs|Codecs]]
-* [[CDI Support|CDI-Support]]
-* [[Spring Support|Spring-Support]]
-
-**Archive**
-* [[Getting started (3.x)|Getting-started-(3.x)]]
-* [[Redis Cluster (3.x)]]
-* [[Publish/Subscribe (3.x)|Pub-Sub-(3.x)]]
-* [[Codecs|Codecs-(3.x)]]
-
-**Internals**
-* [[Command execution reliability|Command-execution-reliability]]
-* [[Connection Internals|Connection-Internals]]
-* [[Dependency Compatibility Matrix|Dependency-compatibility-matrix]]
