@@ -4,7 +4,7 @@
 
 **Getting started**
 * [[Getting started|Getting started]]
-* [[ Getting started with ML Studio| Basic usage] ]
+* [[ Basic usage|Getting started with ML Studio] ]
 
 **Advanced usage**
 * [[Configuring Client resources]]
