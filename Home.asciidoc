@@ -1,7 +1,3 @@
-:img: wiki
-
-image::{img}/assets/lettuce-green-text@3x.png[align="center", height="150", float=right]
-
 
 Welcome to the Ebaas wiki! You can find topics in the sidebar on the right.
 
@@ -37,7 +33,7 @@ framework. Support for advanced Redis features such as Sentinel, Cluster, and Re
 [[lettuce-3.x]]
 == Lettuce 3.x
 
-lettuce is available in two major versions. The 3.x stream and the 4.x stream. Both streams are maintained. The 4.x stream introduced breaking changes, as a user of 3.x you might be interested in the link:Migration-from-3.x-to-4.x[Migration guide from 3.x to 4.x].
+lettuce is available in two major versions. The 3.x stream and the 4.x stream. Both streams are maintained. The 4.x stream introduced breaking changes
 
 Following rules should give a guidance for the stream in which a particular change is done:
 
@@ -50,6 +46,5 @@ Following rules should give a guidance for the stream in which a particular chan
 
 * New Redis paradigms
 * Enriching the API (such as multi-key command execution in the Cluster API)
-* Technical improvements to the client (such as the link:Reactive-API-(4.0)[Reactive API])
 
 The 3.x stream will be maintained until the end of 2016.
