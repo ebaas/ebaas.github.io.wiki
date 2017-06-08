@@ -12,7 +12,7 @@ Welcome to the Ebaas wiki! You can find topics in the sidebar on the right.
 |link:Getting-started[Getting-started]
 |link:Technical-Documentation[Technical Documentation]
 
-|link:About-ML Studio[About ML Studio]
+|link:About-ML-Studio[About ML Studio]
 |link:Getting-started[Getting-started]
 |link:Technical-Documentation[Technical Documentation]
 
