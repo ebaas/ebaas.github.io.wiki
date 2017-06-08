@@ -1,5 +1,5 @@
 
-Welcome to the Ebaas wiki! You can find topics in the sidebar on the right.
+Welcome to the ebaas wiki! You can find topics in the sidebar on the right.
 
 [[quick-navigation]]
 == Quick navigation
