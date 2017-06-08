@@ -10,9 +10,6 @@
 * [[Reactive API (4.x)|Reactive API (4.0)]]
 * [[Reactive API (5.x)|Reactive API (5.0)]]
 * [[Publish/Subscribe|Pub-Sub]]
-* [[Transactions/Multi|Transactions]]
-* [[Redis Command Interfaces|Redis-Command-Interfaces|]]
-* [[Migration from 3.x to 4.x]]
 
 **HA and Sharding**
 * [[Master/Slave|Master Slave]]
