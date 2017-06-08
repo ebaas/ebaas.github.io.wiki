@@ -8,19 +8,16 @@ Welcome to the Ebaas wiki! You can find topics in the sidebar on the right.
 |====
 |Overview |Getting started |Downloads |Technical Documentation
 
-|link:About-Lettuce[About lettuce]
+|link:About-Lettuce[About Ebaas]
 |link:Getting-started[Getting-started]
 |link:Download[Download]
 |link:Technical-Documentation[Technical Documentation]
 
 |Introducing lettuce - why it's built and what it does 
 |How to contribute 
-|A step-by-step guide to use lettuce 
-|Detailed technical documentation on lettuce
+|A step-by-step guide to using Ebaas 
+|Detailed technical documentation on Ebaas
 
 |====
 
-Ebaas is a scalable thread-safe Redis client providing link:Basic-usage[synchronous],
-link:Asynchronous-Connections[asynchronous] and link:Reactive-API[reactive] APIs. Multiple threads may share one connection if they avoid blocking and transactional operations such as `BLPOP` and `MULTI`/`EXEC`.
-Multiple connections are efficiently managed by the excellent https://github.com/netty/netty[netty] NIO
-framework. Support for advanced Redis features such as Sentinel, Cluster, and Redis data models is included.
+Ebaas is an enterprise software for Testing Data Management (TDM).
