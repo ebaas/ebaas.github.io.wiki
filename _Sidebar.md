@@ -1,5 +1,5 @@
 **Intro**
-* [[About Lettuce]]
+* [[About Ebaas]]
 * [[About ML Studio]]
 
 **Getting started**
