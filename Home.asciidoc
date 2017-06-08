@@ -9,12 +9,12 @@ Welcome to the ebaas wiki! You can find topics in the sidebar on the right.
 |Overview |Getting started |Technical Documentation
 
 |link:About-Ebaas[About Ebaas]
-|link:Getting-started[Getting-started]
-|link:Technical-Documentation[Technical Documentation]
+|link:Getting-started[Getting-started with Ebaas]
+|link:Technical-Documentation[Technical Documentation of Ebaas]
 
 |link:About-ML-Studio[About ML Studio]
-|link:Getting-started[Getting-started]
-|link:Technical-Documentation[Technical Documentation]
+|link:Getting-started[Getting-started with ML Studio]
+|link:Technical-Documentation[Technical Documentation of ML Studio]
 
 |====
 
