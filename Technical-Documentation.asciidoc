@@ -1,11 +1,3 @@
-This page contains documentation for the 3.x and 4.x branches.
+This page contains documentation for advanced usages.
 
-[[general-and-3.x-topics]]
-== General and 3.x Topics
-
-* link:Basic-usage[Basic usage]
-* link:SSL-Connections[SSL Connections]
-* link:Unix-Domain-Sockets[Unix Domain Sockets]
-* link:Client-options[Client options]
-* link:Streaming-API[Streaming API]
 
