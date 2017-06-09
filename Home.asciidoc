@@ -18,4 +18,4 @@ Welcome to the ebaas wiki! You can find topics in the sidebar on the right.
 
 |====
 
-Ebaas is an enterprise software for Testing Data Management (TDM).
+
