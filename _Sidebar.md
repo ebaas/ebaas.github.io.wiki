@@ -7,5 +7,5 @@
 * [[Getting started with ML Studio|Basic usage]]
 
 **Advanced usage**
-* [[Configuring Client resources]]
+* [[Create Data Model]]
 
