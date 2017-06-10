@@ -8,8 +8,8 @@
 
 **Advanced usage**
 * [[Create Data Model]]
-* [[Create Web Form]]
-* [[Create Workflow]]
-* [[Create Web Sitemap]]
-* [[Create Data Pipeline]]
-* [[Create Predictive Model]]
+* [[Create Web Forms]]
+* [[Create Workflows]]
+* [[Create Web Sitemaps]]
+* [[Create Data Pipelines]]
+* [[Create Predictive Models]]
