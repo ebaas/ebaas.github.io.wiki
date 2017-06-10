@@ -10,6 +10,6 @@
 * [[Create Data Model]]
 * [[Create Web Forms]]
 * [[Create Workflows]]
-* [[Create Web Sitemaps]]
+* [[Create Web Sitemap]]
 * [[Create Data Pipelines]]
 * [[Create Predictive Models]]
