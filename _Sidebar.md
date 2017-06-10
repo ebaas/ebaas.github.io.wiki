@@ -4,7 +4,7 @@
 
 **Getting started**
 * [[Getting started with Ebaas|Getting started]]
-* [[Getting started with ML Studio|Basic usage]]
+* [[Getting started with ML Studio|Getting started with ML Studio]]
 
 **Advanced usage**
 * [[Create Data Model]]
