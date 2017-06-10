@@ -12,4 +12,4 @@
 * [[Create Workflows]]
 * [[Create Web Sitemap]]
 * [[Create Data Pipelines]]
-* [[Create Predictive Models]]
+* [[Create Predictive Model]]
