@@ -1,1 +1,0 @@
-**This page moved to [[Asynchronous-API]]**.
